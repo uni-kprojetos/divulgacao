@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Maquete Viva – pitch para investidores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#1C2533; --dark2:#26324A; --light:#F6F2EC; --light2:#ECE5DA;
+  --gold:#C9A26B; --gold-ink:#7E5F30; --teal:#1F5C63;
+  --ink:#1C2533; --soft:#4A5363; --soft-d:#C9CFD9;
+}
+body{font-family:'Inter',Arial,sans-serif;color:var(--ink)}
+section{padding:128px;background:var(--light);display:flex;flex-direction:column;box-sizing:border-box}
+section.dark{background:var(--dark);color:var(--light)}
+section.alt{background:var(--light2)}
+section.gold{background:var(--gold);color:var(--dark)}
+h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0}
+h1{font-size:128px;font-weight:700;line-height:1;letter-spacing:-2px}
+h2{font-size:72px;font-weight:600;line-height:1.05;letter-spacing:-1px}
+h3{font-size:36px;font-weight:600;line-height:1.15}
+p{margin:0;font-size:32px;line-height:1.4}
+.eyebrow{font-family:'Space Grotesk',Arial,sans-serif;font-size:24px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--gold-ink);margin-bottom:24px}
+.dark .eyebrow{color:var(--gold)}
+.lead{font-size:36px;color:var(--soft);line-height:1.4}
+.dark .lead{color:var(--soft-d)}
+.small{font-size:24px;color:var(--soft)}
+.dark .small{color:var(--soft-d)}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:var(--soft)}
+.dark .source{color:var(--soft-d)}
+.shot{border-radius:16px;object-fit:cover;box-shadow:0 24px 60px rgba(20,28,40,.25)}
+.row{display:flex;gap:48px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}
+.card{background:var(--light);border-radius:20px;padding:40px}
+.alt .card{background:var(--light)}
+.dark .card{background:var(--dark2)}
+.card h3{margin-bottom:16px}
+.card .txt{font-size:28px;color:var(--soft);line-height:1.4}
+.dark .card .txt{color:var(--soft-d)}
+.big{font-family:'Space Grotesk',Arial,sans-serif;font-size:120px;font-weight:700;line-height:1;letter-spacing:-2px}
+.num{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;font-weight:700;line-height:1;color:var(--teal)}
+.dark .num{color:var(--gold)}
+.ph{color:var(--gold-ink);font-weight:600}
+.dark .ph{color:var(--gold)}
+.rise{animation:rise .6s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+html,body{margin:0;height:100%;background:#0E131B;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;display:none;overflow:hidden}
+#stage>section.on{display:flex}
+#stage>section>*{position:relative}
+#stage>section>[style*="position:absolute"]{position:absolute}
+.source{position:absolute!important}
+table{border-collapse:collapse}
+th,td{text-align:left;padding:14px 20px;border-bottom:1px solid rgba(28,37,51,.16);line-height:1.3}
+th{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;color:var(--gold-ink)}
+td:last-child,th:last-child{background:rgba(31,92,99,.08);font-weight:600;color:var(--teal)}
+[data-video],video.shot{cursor:pointer}
+.vwrap{position:relative;display:inline-block;line-height:0}
+.vwrap .play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(20,28,40,.62);pointer-events:none}
+.vwrap .play::after{content:'';position:absolute;left:28px;top:20px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
+.vwrap.playing .play{display:none}
+#hud{position:fixed;left:0;right:0;bottom:0;height:44px;display:flex;align-items:center;justify-content:center;gap:14px;font:500 13px Inter,Arial,sans-serif;color:#C9CFD9;opacity:0;transition:opacity .25s;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+body:hover #hud,#hud.show{opacity:1}
+#hud button{border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:8px;height:30px;min-width:38px;padding:0 10px;font:inherit;cursor:pointer}
+#hud button:hover{background:rgba(255,255,255,.26)}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:#C9A26B;transition:width .25s}
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="dark" style="justify-content:center">
+<img src="../maquete-viva-pitch/media/cover.jpg" alt="Maquete Viva do Residencial Sonata: prédio em 3D no terreno, com o painel de vendas ao lado" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;opacity:.35">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,#1C2533 0%,rgba(28,37,51,.92) 45%,rgba(28,37,51,.2) 100%)"></div>
+<p class="eyebrow rise">uni-k Projetos Integrados · Pitch</p>
+<h1 class="rise" style="animation-delay:.1s">Maquete Viva</h1>
+<p class="lead rise" style="margin-top:32px;animation-delay:.25s;width:1075px;min-height:108px;translate:0 -4px;box-sizing:border-box;flex:0 0 auto">A maquete do empreendimento em tempo real, todas as informações relevantes atualizadas e em tempo real. Em um link, no celular do cliente.</p>
+<img src="../maquete-viva-pitch/media/unik-claro.png" alt="uni-k Projetos Integrados" style="position:absolute;left:128px;bottom:96px;width:192px;height:90px;object-fit:contain">
+</section>
+<section id="gancho" class="light" style="padding:128px 128px 160px">
+<div class="row" style="gap:80px;align-items:center;flex:1">
+<div style="flex:1">
+<p class="eyebrow">A pergunta</p>
+<h2 style="font-size:80px">Quanto custa uma maquete física?</h2>
+<h2 style="font-size:80px;color:#1F5C63;margin-top:24px">E quantas unidades ela vende depois que o estande fecha?</h2>
+<p class="lead" style="margin-top:48px">A maquete física de um empreendimento de 82 apartamentos em Gramado custou R$ 70.000. Fica parada no estande e nunca chega ao celular do comprador.</p>
+</div>
+<img class="shot" src="../maquete-viva-pitch/media/maquete-riserva-still.jpg" data-video="../maquete-viva-pitch/media/maquete-riserva.mp4" alt="Vídeo da maquete física do Riserva Lago Negro, em Gramado, no estande de vendas" style="width:430px;height:764px;object-fit:cover">
+</div>
+<p class="source">Fonte: valor real de maquete física de empreendimento em Gramado/RS.</p>
+</section>
+<section id="demo" class="dark">
+<p class="eyebrow">Demonstração ao vivo</p>
+<div class="row" style="align-items:center;gap:96px;flex:1">
+<div style="flex:1">
+<h2 style="font-size:96px">Abram no celular de vocês.</h2>
+<p class="lead" style="margin-top:40px">Sem aplicativo, sem cadastro. Toquem numa unidade, abram as plantas, mudem o sol para o inverno, liguem o modo noite e troquem para o modo Obra.</p>
+<p class="small" style="margin-top:40px">uni-kprojetos.github.io/Sonata/vendas</p>
+</div>
+<div style="background:#F6F2EC;border-radius:24px;padding:32px">
+<img src="../maquete-viva-pitch/media/qr.png" alt="QR code que abre a Maquete Viva do Residencial Sonata" style="width:480px;height:480px;object-fit:contain">
+</div>
+</div>
+</section>
+<section id="problema" class="alt">
+<p class="eyebrow">O problema</p>
+<h2 style="width:1500px">Lançamento ainda se vende com objeto parado, PDF e planilha.</h2>
+<div class="cards">
+<div class="card"><h3>Maquete física</h3><p class="txt">Cara, frágil e presa ao estande. Não mostra o que está disponível nem como está a obra.</p></div>
+<div class="card"><h3>Planta e tabela soltas</h3><p class="txt">Planta em PDF, preço em planilha, status no WhatsApp. O corretor junta tudo na hora e erra.</p></div>
+<div class="card"><h3>Comprador no celular</h3><p class="txt">Quer ver andar, vista, sol e parcela antes de visitar. Se não acha rápido, olha o lançamento do vizinho.</p></div>
+</div>
+</section>
+<section id="solucao" class="light">
+<p class="eyebrow">A solução</p>
+<div class="row" style="gap:80px;align-items:flex-start">
+<div style="width:620px">
+<h2>Uma maquete VIVA ligada à tabela de vendas.</h2>
+<p class="lead" style="margin-top:40px">Feita a partir dos projetos reais do prédio. Cada apartamento é clicável e mostra área, posição, valor e fluxo de pagamento.</p>
+<p class="lead" style="margin-top:32px">Dois modos na mesma maquete: <b>Comercial</b>, para vender, e <b>Obra</b>, para mostrar a construção como está hoje.</p>
+</div>
+<img class="shot" src="../maquete-viva-pitch/media/ficha.jpg" alt="Ficha do apartamento 401 aberta ao lado da maquete 3D, com área, pavimento, vagas, fluxo de pagamento e ambientes (valores borrados)" style="width:964px;height:542px">
+</div>
+</section>
+<section id="recursos" class="alt">
+<p class="eyebrow">O que ela faz</p>
+<h2>Tudo que o comprador pergunta, em um toque.</h2>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:56px">
+<div><img class="shot" src="../maquete-viva-pitch/media/disp-still.jpg" data-video="../maquete-viva-pitch/media/disp.mp4" data-video-start="click" alt="Prédio em volumes coloridos por status de venda: vermelho vendido, verde disponível" style="width:313px;height:280px"><h3 style="margin-top:24px">Modo disponibilidade</h3><p class="small" style="margin-top:8px">Disponível, reservado e vendido no prédio em 3D.</p></div>
+<div><img class="shot" src="../maquete-viva-pitch/media/solar-still.jpg" data-video="../maquete-viva-pitch/media/solar.mp4" data-video-start="click" alt="Trajetória do sol sobre o prédio com marcação das horas" style="width:313px;height:280px"><h3 style="margin-top:24px">Modo solar</h3><p class="small" style="margin-top:8px">Trajetória do sol em todas as estações e horários.</p></div>
+<div><img class="shot" src="../maquete-viva-pitch/media/plantas-still.jpg" data-video="../maquete-viva-pitch/media/plantas.mp4" data-video-start="click" alt="Planta humanizada do apartamento 401" style="width:313px;height:280px"><h3 style="margin-top:24px">Plantas</h3><p class="small" style="margin-top:8px">Pavimento com a unidade marcada e planta humanizada.</p></div>
+<div><img class="shot" src="../maquete-viva-pitch/media/areas-still.jpg" data-video="../maquete-viva-pitch/media/areas.mp4" data-video-start="click" alt="Ficha do apartamento 401 com área privativa, pavimento e vagas" style="width:313px;height:280px"><h3 style="margin-top:24px">Áreas</h3><p class="small" style="margin-top:8px">Área privativa da unidade e área de cada ambiente.</p></div>
+<div><img class="shot" src="../maquete-viva-pitch/media/valores-still.jpg" data-video="../maquete-viva-pitch/media/valores.mp4" data-video-start="click" alt="Fluxo de pagamento com ato, mensais, reforços e chaves (valores borrados)" style="width:313px;height:280px"><h3 style="margin-top:24px">Valores</h3><p class="small" style="margin-top:8px">Valor de tabela, parcelas mensais, reforços e chaves.</p></div>
+</div>
+</section>
+<section id="recursos2" class="dark">
+<p class="eyebrow">E tem mais</p>
+<h2>Vende à noite, mostra por dentro e acompanha a obra.</h2>
+<div class="row" style="gap:48px;margin-top:56px">
+<div style="flex:1"><img class="shot" src="../maquete-viva-pitch/media/noite-still.jpg" data-video="../maquete-viva-pitch/media/noite.mp4" data-video-start="click" alt="Maquete à noite com as unidades vendidas acesas" style="width:522px;height:294px"><h3 style="margin-top:28px">Modo noite</h3><p class="small" style="margin-top:8px">Cada apartamento vendido acende as próprias janelas. Prédio aceso mostra a força do lançamento.</p></div>
+<div style="flex:1"><img class="shot" src="../maquete-viva-pitch/media/fotos-still.jpg" data-video="../maquete-viva-pitch/media/fotos.mp4" data-video-start="click" alt="Imagem interna do living do apartamento 104 aberta a partir da planta" style="width:522px;height:294px"><h3 style="margin-top:28px">Imagens internas</h3><p class="small" style="margin-top:8px">A câmera na planta mostra de onde é cada imagem: apartamentos, salão de festas, piscina, academia e hall.</p></div>
+<div style="flex:1"><img class="shot" src="../maquete-viva-pitch/media/obra-still.jpg" data-video="../maquete-viva-pitch/media/obra.mp4" data-video-start="click" alt="Modo Obra com avanço físico por pavimento e cronograma" style="width:522px;height:294px"><h3 style="margin-top:28px">Modo obra e cronograma</h3><p class="small" style="margin-top:8px">Avanço físico por pavimento e etapa, e a linha do tempo da obra, da fundação ao acabamento.</p></div>
+</div>
+</section>
+<section id="diferencial" class="light">
+<p class="eyebrow">Por que é diferente</p>
+<h2>Nasce do projeto de engenharia, não de um render.</h2>
+<table style="margin-top:56px;font-size:28px;width:1664px">
+<tr><th style="width:34%"></th><th style="width:22%">Maquete física</th><th style="width:22%">Render ou tour 3D</th><th style="width:22%">Maquete Viva</th></tr>
+<tr><td>Vai ao celular do comprador</td><td>Não</td><td>Sim</td><td>Sim</td></tr>
+<tr><td>Mostra status de venda</td><td>Não</td><td>Não</td><td>Sim, atualizado</td></tr>
+<tr><td>Preço e fluxo por unidade</td><td>Não</td><td>Não</td><td>Sim</td></tr>
+<tr><td>Sol real por data e hora</td><td>Não</td><td>Às vezes</td><td>Sim</td></tr>
+<tr><td>Acompanha a obra</td><td>Não</td><td>Não</td><td>Sim</td></tr>
+<tr><td>Feita do projeto executivo</td><td>Não</td><td>Parcial</td><td>Sim</td></tr>
+</table>
+</section>
+<section id="tracao" class="dark">
+<p class="eyebrow">Tração</p>
+<h2>Já está em uso em lançamentos reais.</h2>
+<div class="cards">
+<div class="card"><p class="num">3</p><h3 style="margin-top:24px">empreendimentos</h3><p class="txt" style="margin-top:8px">Sonata, Riserva Lago Negro e Smart Park Firenze, em Gramado/RS.</p></div>
+<div class="card"><p class="num">2</p><h3 style="margin-top:24px">incorporadoras</h3><p class="txt" style="margin-top:8px">Construtora PRG e Hasam. Nova proposta em andamento com a PRG.</p></div>
+<div class="card"><p class="num ph">R$ 35.000</p><h3 style="margin-top:24px">4 orçamentos</h3></div>
+</div>
+</section>
+<section id="modelo" class="light">
+<p class="eyebrow">Modelo de receita</p>
+<h2>Implantação por unidade + atualizações.</h2>
+<div class="row" style="margin-top:56px;gap:32px">
+<div class="card" style="flex:1;background:#ECE5DA"><p class="small">Implantação</p><p class="num" style="margin-top:16px">R$ 100</p><p class="txt" style="margin-top:16px;font-size:28px;color:#4A5363">por unidade até a 100ª, e R$ 20 por unidade acima disso.</p></div>
+<div class="card" style="flex:1;background:#ECE5DA"><p class="small">Atualização</p><p class="num" style="margin-top:16px">R$ 200</p><p class="txt" style="margin-top:16px;font-size:28px;color:#4A5363">por atualização: nova tabela de preços, status de vendas ou avanço da obra.</p></div>
+<div class="card" style="flex:1;background:#1C2533;color:#F6F2EC"><p class="small" style="color:#C9CFD9">Empreendimento de 82 aptos em Gramado</p><p class="num" style="margin-top:16px;color:#C9A26B">R$ 8.200</p><p class="txt" style="margin-top:16px;font-size:28px;color:#C9CFD9">de implantação + R$ 200 por atualização, contra R$ 70.000 da maquete física.</p></div>
+</div>
+<p class="lead" style="margin-top:48px">Custo de produção por maquete: <span class="ph">[__ horas]</span>. Margem estimada: <span class="ph">[__%]</span>.</p>
+</section>
+<section id="mercado" class="alt" style="padding:128px 128px 160px">
+<p class="eyebrow">Mercado</p>
+<h2>O Brasil lançou um recorde de imóveis em 2025.</h2>
+<div class="row" style="margin-top:64px;gap:48px">
+<div style="flex:1"><p class="big" style="color:#1F5C63;font-size:88px">453 mil</p><p class="lead" style="margin-top:16px">unidades residenciais lançadas em 2025, alta de 10,6% sobre 2024.</p></div>
+<div style="flex:1"><p class="big" style="color:#1F5C63;font-size:88px">R$ 292 bi</p><p class="lead" style="margin-top:16px">em valor geral lançado, em 221 municípios de todos os estados.</p></div>
+<div style="flex:1"><p class="big" style="font-size:88px">R$ 45 mi</p><p class="lead" style="margin-top:16px">por ano se cada unidade lançada pagasse só a implantação da Maquete Viva. Teto teórico.</p></div>
+</div>
+<p class="source">Fonte: CBIC, Indicadores Imobiliários Nacionais, 4º tri 2025. Teto teórico: cálculo uni-k (453 mil × R$ 100), sem atualizações.</p>
+</section>
+<section id="concorrencia" class="light">
+<p class="eyebrow">Concorrência</p>
+<h2>Existem ferramentas parecidas. Poucas saem do projeto de engenharia.</h2>
+<div class="cards">
+<div class="card" style="background:#ECE5DA"><h3>Maquetistas e renders</h3><p class="txt">Bonito, mas estático. Não sabe o que foi vendido nem como está a obra.</p></div>
+<div class="card" style="background:#ECE5DA"><h3>Plataformas interativas</h3><p class="txt">Já existem no Brasil. Em geral partem de modelagem visual, sem o projeto executivo por trás.</p></div>
+<div class="card" style="background:#1C2533;color:#F6F2EC"><h3>Maquete Viva</h3><p class="txt" style="color:#C9CFD9">Escritório de projetos em BIM: o mesmo modelo da obra vira a maquete, com venda e obra juntas.</p></div>
+</div>
+</section>
+<section id="escala" class="alt">
+<p class="eyebrow">Como escala</p>
+<h2>Equipe enxuta, processo automatizado.</h2>
+<div class="cards">
+<div class="card"><p class="num">1</p><h3 style="margin-top:20px">Pipeline</h3><p class="txt" style="margin-top:8px">Do arquivo do projeto à maquete publicada com processo padronizado e automatizado.</p></div>
+<div class="card"><p class="num">2</p><h3 style="margin-top:20px">Canais</h3><p class="txt" style="margin-top:8px">Venda por imobiliárias, construtoras parceiras e clientes de projeto da uni-k.</p></div>
+<div class="card"><p class="num">3</p><h3 style="margin-top:20px">Recorrência</h3><p class="txt" style="margin-top:8px">Cada nova tabela, venda ou medição de obra é uma atualização paga. A base cresce sem crescer a equipe.</p></div>
+</div>
+</section>
+<section id="equipe" class="light">
+<p class="eyebrow">Quem faz</p>
+<div class="row" style="gap:96px;align-items:center;flex:1">
+<div style="flex:1">
+<h2>uni-k Projetos Integrados</h2>
+<p class="lead" style="margin-top:40px">Escritório de arquitetura e engenharia especializado em projetos integrados em BIM: estrutura, hidráulica, elétrica, climatização, incêndio e gás.</p>
+<p class="lead" style="margin-top:32px">Atua em todo o Brasil. Fundadores: Alan Einsfeldt e Katia Schierholt.</p>
+</div>
+<img src="../maquete-viva-pitch/media/unik.png" alt="Logo uni-k Projetos Integrados" style="width:480px;height:225px;object-fit:contain">
+</div>
+</section>
+<section id="pedido" class="gold" style="justify-content:center">
+<p class="eyebrow" style="color:#1C2533">O pedido</p>
+<h2 style="font-size:96px">Buscamos [R$ ___] por [__%] da Maquete Viva.</h2>
+<div class="row" style="margin-top:64px;gap:32px">
+<div class="card" style="flex:1"><p class="num">[__%]</p><h3 style="margin-top:20px">Vendas e marketing</h3><p class="txt" style="margin-top:8px">Anúncios para incorporadoras e parcerias com imobiliárias.</p></div>
+<div class="card" style="flex:1"><p class="num">[__%]</p><h3 style="margin-top:20px">Produto</h3><p class="txt" style="margin-top:8px">Automatizar a montagem e o painel de gestão da incorporadora.</p></div>
+<div class="card" style="flex:1"><p class="num">[__%]</p><h3 style="margin-top:20px">Operação</h3><p class="txt" style="margin-top:8px">Hospedagem, suporte e atualização das tabelas.</p></div>
+</div>
+</section>
+<section id="fim" class="dark" style="justify-content:center">
+<img src="../maquete-viva-pitch/media/noite-still.jpg" alt="Maquete Viva à noite, com as unidades vendidas acesas" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;opacity:.4">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg,#1C2533 0%,rgba(28,37,51,.9) 50%,rgba(28,37,51,.3) 100%)"></div>
+<p class="eyebrow">Maquete Viva</p>
+<h1 style="font-size:104px;width:1100px">Cada apartamento vendido acende.</h1>
+<p class="lead" style="margin-top:40px">Alan Einsfeldt · alan@uni-kprojetos.com.br · (51) 99968-9622</p>
+<p class="small" style="margin-top:16px">www.uni-kprojetos.com.br</p>
+</section>
+</div>
+<div id="hud"><button id="b-prev" aria-label="Slide anterior">‹</button><span id="cnt"></span><button id="b-next" aria-label="Próximo slide">›</button><button id="b-full">Tela cheia</button></div>
+<div id="bar"></div>
+<script>
+(function(){
+  var stage=document.getElementById('stage'),S=[].slice.call(stage.children),i=0;
+  function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='scale('+k+') translate(-50%,-50%)';}
+  addEventListener('resize',fit);fit();
+  // vídeos: clique para tocar / pausar
+  S.forEach(function(sec){[].slice.call(sec.querySelectorAll('img[data-video]')).forEach(function(img){
+    var w=document.createElement('span');w.className='vwrap';img.parentNode.insertBefore(w,img);
+    var v=document.createElement('video');v.className=img.className;v.setAttribute('style',img.getAttribute('style'));v.poster=img.getAttribute('src');
+    v.preload='none';v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('aria-label',img.alt);v.dataset.src=img.dataset.video;v.dataset.auto=img.dataset.videoStart==='click'?'':'1';
+    var p=document.createElement('span');p.className='play';w.appendChild(v);w.appendChild(p);img.remove();
+    v.addEventListener('click',function(e){e.stopPropagation();tog(v);});
+    v.addEventListener('play',function(){w.classList.add('playing')});v.addEventListener('pause',function(){w.classList.remove('playing')});
+  });});
+  function tog(v,on){if(!v.src)v.src=v.dataset.src;if(on===undefined)on=v.paused;if(on){var q=v.play();if(q&&q.catch)q.catch(function(){});}else v.pause();}
+  function go(n,noHash){
+    n=Math.max(0,Math.min(S.length-1,n));
+    [].slice.call(S[i].querySelectorAll('video')).forEach(function(v){v.pause()});
+    S[i].classList.remove('on');i=n;S[i].classList.add('on');
+    [].slice.call(S[i].querySelectorAll('video')).forEach(function(v){if(v.dataset.auto)tog(v,true)});
+    document.getElementById('cnt').textContent=(i+1)+' / '+S.length;
+    document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';
+    if(!noHash)history.replaceState(null,'','#'+(i+1));
+  }
+  var h=parseInt(location.hash.slice(1),10);go(h>0?h-1:0,true);
+  addEventListener('keydown',function(e){
+    if(['ArrowRight','PageDown',' ','Enter'].indexOf(e.key)>=0){e.preventDefault();go(i+1);}
+    else if(['ArrowLeft','PageUp','Backspace'].indexOf(e.key)>=0){e.preventDefault();go(i-1);}
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);
+    else if(e.key==='f'||e.key==='F')full();
+  });
+  function full(){var d=document;if(d.fullscreenElement)d.exitFullscreen();else if(d.documentElement.requestFullscreen)d.documentElement.requestFullscreen();}
+  document.getElementById('b-prev').onclick=function(e){e.stopPropagation();go(i-1)};
+  document.getElementById('b-next').onclick=function(e){e.stopPropagation();go(i+1)};
+  document.getElementById('b-full').onclick=function(e){e.stopPropagation();full()};
+  stage.addEventListener('click',function(e){if(e.target.closest('a,video,button'))return;go(i+(e.clientX<innerWidth*0.25?-1:1));});
+  var tx=null;addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50)go(i+(dx<0?1:-1));},{passive:true});
+  var hud=document.getElementById('hud'),t;addEventListener('touchstart',function(){hud.classList.add('show');clearTimeout(t);t=setTimeout(function(){hud.classList.remove('show')},2500)},{passive:true});
+})();
+</script>
+</body>
+</html>

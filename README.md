@@ -6,7 +6,8 @@ Material de apresentação publicado no GitHub Pages.
 |---|---|
 | Arquitetos | https://uni-kprojetos.github.io/divulgacao/arquitetos/ |
 | Incorporadoras e construtoras | https://uni-kprojetos.github.io/divulgacao/incorporadoras/ |
-| Investidores (pitch Maquete Viva) | https://uni-kprojetos.github.io/divulgacao/maquete-viva-pitch/ |
+| Apresentação de vendas da Maquete Viva | https://uni-kprojetos.github.io/divulgacao/maquete-viva-pitch/ |
+| Investidores (pitch Maquete Viva, versão anterior) | https://uni-kprojetos.github.io/divulgacao/maquete-viva-pitch-investidores/ |
 
 - `assets/`: imagens e vídeos compartilhados pelas duas páginas (`criativo-unik.mp4`, `hotel-unik.mp4`).
 - O modelo 3D abre o visualizador publicado em https://uni-kprojetos.github.io/Alphaville/
